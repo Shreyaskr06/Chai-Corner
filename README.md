@@ -2,7 +2,7 @@
 
 A simple and cozy café website built with pure HTML and CSS.
 
-**Live Demo:** [https://shreyaskr06.github.io/Chai-Corner/](https://shreyaskr06.github.io/Chai-Corner/)
+**Live Demo:** [shreyaskr06.github.io/Chai-Corner/index.html](https://shreyaskr06.github.io/Chai-Corner/index.html)
 
 ---
 
